@@ -46,7 +46,7 @@ Supported restoration includes Spectrum RAM, Z80 CPU registers, interrupt state,
 
 The in-RAM receiver needs a small documented scratch footprint until it jumps to the restored PC. The converter places it in an all-zero fixed-RAM run while protecting the saved PC instruction, stack word, and IM2 vector page; otherwise it uses a screen fallback. If even that fallback intersects critical execution state, conversion is rejected instead of producing a known-unsafe load. Z80 files with unequal IFF1/IFF2 or v1 SamRom state, and 128K SNA files with conflicting duplicate bank 2/5 data, are likewise rejected because those states cannot be restored unambiguously.
 
-The snapshot host implementation has semantic and waveform test coverage, but real-hardware acceptance is recorded separately for repeated Android-to-48K and Android-to-128K loads before the feature is considered hardware-validated.
+The snapshot host implementation has semantic and waveform test coverage and has been tested on real hardware.
 
 ## In Memory of Andriy S'omak
 
